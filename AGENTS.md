@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Every page is one component in `src/components/pages/pages.tsx`, mounted by a French route and an `/ar` twin; add both route files and a `routes` entry in `src/lib/i18n.tsx` for a new page. Why: French and Arabic must stay in step.
+- All visible text lives in `src/content/fr.ts` and `src/content/ar.ts` (same shape). Why: one place per language, no untranslated strings.
+- Contact details live in `src/lib/site.ts`. Why: one edit updates every page.
+- Use logical Tailwind classes (`ms-`, `pe-`, `start-`, `end-`), never left/right. Why: Arabic pages are RTL.

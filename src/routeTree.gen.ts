@@ -10,33 +10,206 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ElevageRouteImport } from './routes/elevage'
+import { Route as ProduitsRouteImport } from './routes/produits'
+import { Route as ProfessionnelsRouteImport } from './routes/professionnels'
+import { Route as QualiteRouteImport } from './routes/qualite'
+import { Route as TechnologieRouteImport } from './routes/technologie'
+import { Route as ArIndexRouteImport } from './routes/ar.index'
+import { Route as ArContactRouteImport } from './routes/ar.contact'
+import { Route as ArElevageRouteImport } from './routes/ar.elevage'
+import { Route as ArProduitsRouteImport } from './routes/ar.produits'
+import { Route as ArProfessionnelsRouteImport } from './routes/ar.professionnels'
+import { Route as ArQualiteRouteImport } from './routes/ar.qualite'
+import { Route as ArTechnologieRouteImport } from './routes/ar.technologie'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ElevageRoute = ElevageRouteImport.update({
+  id: '/elevage',
+  path: '/elevage',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProduitsRoute = ProduitsRouteImport.update({
+  id: '/produits',
+  path: '/produits',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProfessionnelsRoute = ProfessionnelsRouteImport.update({
+  id: '/professionnels',
+  path: '/professionnels',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QualiteRoute = QualiteRouteImport.update({
+  id: '/qualite',
+  path: '/qualite',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TechnologieRoute = TechnologieRouteImport.update({
+  id: '/technologie',
+  path: '/technologie',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArIndexRoute = ArIndexRouteImport.update({
+  id: '/ar/',
+  path: '/ar/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArContactRoute = ArContactRouteImport.update({
+  id: '/ar/contact',
+  path: '/ar/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArElevageRoute = ArElevageRouteImport.update({
+  id: '/ar/elevage',
+  path: '/ar/elevage',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArProduitsRoute = ArProduitsRouteImport.update({
+  id: '/ar/produits',
+  path: '/ar/produits',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArProfessionnelsRoute = ArProfessionnelsRouteImport.update({
+  id: '/ar/professionnels',
+  path: '/ar/professionnels',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArQualiteRoute = ArQualiteRouteImport.update({
+  id: '/ar/qualite',
+  path: '/ar/qualite',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArTechnologieRoute = ArTechnologieRouteImport.update({
+  id: '/ar/technologie',
+  path: '/ar/technologie',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/elevage': typeof ElevageRoute
+  '/produits': typeof ProduitsRoute
+  '/professionnels': typeof ProfessionnelsRoute
+  '/qualite': typeof QualiteRoute
+  '/technologie': typeof TechnologieRoute
+  '/ar/contact': typeof ArContactRoute
+  '/ar/elevage': typeof ArElevageRoute
+  '/ar/produits': typeof ArProduitsRoute
+  '/ar/professionnels': typeof ArProfessionnelsRoute
+  '/ar/qualite': typeof ArQualiteRoute
+  '/ar/technologie': typeof ArTechnologieRoute
+  '/ar/': typeof ArIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/elevage': typeof ElevageRoute
+  '/produits': typeof ProduitsRoute
+  '/professionnels': typeof ProfessionnelsRoute
+  '/qualite': typeof QualiteRoute
+  '/technologie': typeof TechnologieRoute
+  '/ar/contact': typeof ArContactRoute
+  '/ar/elevage': typeof ArElevageRoute
+  '/ar/produits': typeof ArProduitsRoute
+  '/ar/professionnels': typeof ArProfessionnelsRoute
+  '/ar/qualite': typeof ArQualiteRoute
+  '/ar/technologie': typeof ArTechnologieRoute
+  '/ar': typeof ArIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/elevage': typeof ElevageRoute
+  '/produits': typeof ProduitsRoute
+  '/professionnels': typeof ProfessionnelsRoute
+  '/qualite': typeof QualiteRoute
+  '/technologie': typeof TechnologieRoute
+  '/ar/contact': typeof ArContactRoute
+  '/ar/elevage': typeof ArElevageRoute
+  '/ar/produits': typeof ArProduitsRoute
+  '/ar/professionnels': typeof ArProfessionnelsRoute
+  '/ar/qualite': typeof ArQualiteRoute
+  '/ar/technologie': typeof ArTechnologieRoute
+  '/ar/': typeof ArIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/contact'
+    | '/elevage'
+    | '/produits'
+    | '/professionnels'
+    | '/qualite'
+    | '/technologie'
+    | '/ar/contact'
+    | '/ar/elevage'
+    | '/ar/produits'
+    | '/ar/professionnels'
+    | '/ar/qualite'
+    | '/ar/technologie'
+    | '/ar/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/contact'
+    | '/elevage'
+    | '/produits'
+    | '/professionnels'
+    | '/qualite'
+    | '/technologie'
+    | '/ar/contact'
+    | '/ar/elevage'
+    | '/ar/produits'
+    | '/ar/professionnels'
+    | '/ar/qualite'
+    | '/ar/technologie'
+    | '/ar'
+  id:
+    | '__root__'
+    | '/'
+    | '/contact'
+    | '/elevage'
+    | '/produits'
+    | '/professionnels'
+    | '/qualite'
+    | '/technologie'
+    | '/ar/contact'
+    | '/ar/elevage'
+    | '/ar/produits'
+    | '/ar/professionnels'
+    | '/ar/qualite'
+    | '/ar/technologie'
+    | '/ar/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ContactRoute: typeof ContactRoute
+  ElevageRoute: typeof ElevageRoute
+  ProduitsRoute: typeof ProduitsRoute
+  ProfessionnelsRoute: typeof ProfessionnelsRoute
+  QualiteRoute: typeof QualiteRoute
+  TechnologieRoute: typeof TechnologieRoute
+  ArContactRoute: typeof ArContactRoute
+  ArElevageRoute: typeof ArElevageRoute
+  ArProduitsRoute: typeof ArProduitsRoute
+  ArProfessionnelsRoute: typeof ArProfessionnelsRoute
+  ArQualiteRoute: typeof ArQualiteRoute
+  ArTechnologieRoute: typeof ArTechnologieRoute
+  ArIndexRoute: typeof ArIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +221,115 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/elevage': {
+      id: '/elevage'
+      path: '/elevage'
+      fullPath: '/elevage'
+      preLoaderRoute: typeof ElevageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/produits': {
+      id: '/produits'
+      path: '/produits'
+      fullPath: '/produits'
+      preLoaderRoute: typeof ProduitsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/professionnels': {
+      id: '/professionnels'
+      path: '/professionnels'
+      fullPath: '/professionnels'
+      preLoaderRoute: typeof ProfessionnelsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/qualite': {
+      id: '/qualite'
+      path: '/qualite'
+      fullPath: '/qualite'
+      preLoaderRoute: typeof QualiteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/technologie': {
+      id: '/technologie'
+      path: '/technologie'
+      fullPath: '/technologie'
+      preLoaderRoute: typeof TechnologieRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ar/': {
+      id: '/ar/'
+      path: '/ar'
+      fullPath: '/ar/'
+      preLoaderRoute: typeof ArIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ar/contact': {
+      id: '/ar/contact'
+      path: '/ar/contact'
+      fullPath: '/ar/contact'
+      preLoaderRoute: typeof ArContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ar/elevage': {
+      id: '/ar/elevage'
+      path: '/ar/elevage'
+      fullPath: '/ar/elevage'
+      preLoaderRoute: typeof ArElevageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ar/produits': {
+      id: '/ar/produits'
+      path: '/ar/produits'
+      fullPath: '/ar/produits'
+      preLoaderRoute: typeof ArProduitsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ar/professionnels': {
+      id: '/ar/professionnels'
+      path: '/ar/professionnels'
+      fullPath: '/ar/professionnels'
+      preLoaderRoute: typeof ArProfessionnelsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ar/qualite': {
+      id: '/ar/qualite'
+      path: '/ar/qualite'
+      fullPath: '/ar/qualite'
+      preLoaderRoute: typeof ArQualiteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ar/technologie': {
+      id: '/ar/technologie'
+      path: '/ar/technologie'
+      fullPath: '/ar/technologie'
+      preLoaderRoute: typeof ArTechnologieRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ContactRoute: ContactRoute,
+  ElevageRoute: ElevageRoute,
+  ProduitsRoute: ProduitsRoute,
+  ProfessionnelsRoute: ProfessionnelsRoute,
+  QualiteRoute: QualiteRoute,
+  TechnologieRoute: TechnologieRoute,
+  ArContactRoute: ArContactRoute,
+  ArElevageRoute: ArElevageRoute,
+  ArProduitsRoute: ArProduitsRoute,
+  ArProfessionnelsRoute: ArProfessionnelsRoute,
+  ArQualiteRoute: ArQualiteRoute,
+  ArTechnologieRoute: ArTechnologieRoute,
+  ArIndexRoute: ArIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
